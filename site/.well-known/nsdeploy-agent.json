@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "coach_concours_bf",
+  "front_man": "coach",
+  "available": false,
+  "reason": "This is a static bundle; a public MCP facade requires an application host."
+}

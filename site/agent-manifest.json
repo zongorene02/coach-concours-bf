@@ -1,0 +1,82 @@
+{
+  "brand": "Coach Concours BF Assistant",
+  "networks": [
+    {
+      "name": "coach_concours_bf",
+      "front_man": "coach",
+      "hocon": "./coach_concours_bf.network.json",
+      "description": "Prépare les candidats aux concours de la fonction publique du Burkina Faso : recherche de concours, questions corrigées et plan de révision.",
+      "tags": [
+        "agentified-website",
+        "education",
+        "burkina-faso"
+      ],
+      "sample_queries": [
+        "Quel diplôme faut-il pour le concours des adjoints administratifs ?",
+        "Je prépare le concours d'infirmier, aide-moi à m'entraîner.",
+        "Pose-moi 3 questions d'histoire du Burkina Faso.",
+        "Fais-moi un plan de révision pour un concours dans 8 semaines, avec 6 heures par semaine.",
+        "Inscris-moi au concours des douanes et donne-moi la date des épreuves."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "coach_concours_bf",
+    "front_man": "coach",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0B5D3B"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "coach_concours_bf",
+        "front_man": "coach",
+        "aliases": [
+          "coach_concours_bf",
+          "coach"
+        ],
+        "url": "coach_concours_bf"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "list_subjects",
+      "find_exam",
+      "draw_questions",
+      "check_answer",
+      "revision_plan"
+    ]
+  }
+}

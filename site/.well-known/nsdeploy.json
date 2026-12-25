@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "coach_concours_bf",
+      "front_man": "coach",
+      "aliases": [
+        "coach_concours_bf",
+        "coach"
+      ],
+      "url": "coach_concours_bf"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,9 @@
+// Worker Cloudflare qui publie le site statique Coach Concours BF (dossier site/).
+// Déploiement : npx wrangler deploy (après npx wrangler login, fait par vous).
+{
+  "name": "coach-concours-bf",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site"
+  }
+}

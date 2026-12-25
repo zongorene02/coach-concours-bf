@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coach Concours BF — préparer les concours de la fonction publique du Burkina Faso</title>
+  <meta name="description" content="Entraînez-vous aux concours de la fonction publique du Burkina Faso : questions à choix multiples corrigées, recherche de concours et plan de révision, avec un assistant IA en option.">
+  <link rel="agent-manifest" href="agent-manifest.json">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assistant.css">
+  <script type="module" src="app.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#entrainement">Aller à l'entraînement</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Coach Concours BF, accueil">
+        <span class="brand-mark" aria-hidden="true">CC</span>
+        <span class="brand-name">Coach Concours <strong>BF</strong></span>
+      </a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#entrainement">S'entraîner</a>
+        <a href="#concours">Concours</a>
+        <a href="#plan">Plan de révision</a>
+        <a href="#assistant">Assistant</a>
+      </nav>
+    </div>
+    <div class="band" aria-hidden="true"></div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Fonction publique du Burkina Faso</p>
+          <h1>Préparez votre concours, une question à la fois.</h1>
+          <p class="lead">Tirez des questions par matière et par niveau, voyez la correction expliquée, retrouvez le diplôme demandé pour un concours et obtenez un plan de révision jusqu'au jour J. Tout marche directement sur cette page ; l'assistant IA est un plus.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="#entrainement">Commencer l'entraînement</a>
+            <a class="btn btn-ghost" href="#assistant">Demander à l'assistant</a>
+          </p>
+        </div>
+        <ul class="stats" aria-label="Contenu disponible">
+          <li><strong id="stat-questions">…</strong><span>questions corrigées</span></li>
+          <li><strong id="stat-subjects">…</strong><span>matières</span></li>
+          <li><strong id="stat-themes">…</strong><span>thèmes</span></li>
+          <li><strong id="stat-exams">…</strong><span>concours répertoriés</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <aside class="notice" aria-label="À savoir">
+        <p><strong>À savoir.</strong> Les questions sont des <strong>contenus de préparation</strong> rédigés pour la plateforme Réussite Concours, <strong>pas des annales officielles</strong>. Les dates, les inscriptions, le nombre de postes et les résultats officiels sont sur <a id="official-link" href="https://www.concours.gov.bf/" rel="noopener">concours.gov.bf</a>.</p>
+      </aside>
+      <p id="load-error" class="alert" role="alert" hidden></p>
+    </div>
+
+    <section id="entrainement" class="section" aria-labelledby="train-heading">
+      <div class="wrap">
+        <h2 id="train-heading">S'entraîner</h2>
+        <p class="section-lead">Choisissez une matière et un thème, puis répondez. La correction et l'explication s'affichent aussitôt.</p>
+        <div class="train-grid">
+          <form id="draw-form" class="card form-card" novalidate>
+            <label for="subject">Matière</label>
+            <select id="subject" name="subject" required></select>
+            <label for="theme">Thème</label>
+            <select id="theme" name="theme" required></select>
+            <div class="field-row">
+              <div>
+                <label for="level">Niveau</label>
+                <select id="level" name="level">
+                  <option value="">Tous les niveaux</option>
+                  <option value="CEP">CEP</option>
+                  <option value="BEPC">BEPC</option>
+                  <option value="BAC">BAC</option>
+                  <option value="SUP">Supérieur</option>
+                </select>
+              </div>
+              <div>
+                <label for="count">Questions</label>
+                <input id="count" name="count" type="number" min="1" max="10" value="3" inputmode="numeric">
+              </div>
+            </div>
+            <button id="draw-button" class="btn btn-primary" type="submit">Tirer les questions</button>
+            <p id="draw-error" class="alert" role="alert" hidden></p>
+          </form>
+
+          <aside class="card progress-card" aria-labelledby="progress-heading">
+            <h3 id="progress-heading">Bilan de la séance</h3>
+            <p class="progress-score"><strong id="progress-correct">0</strong> bonne(s) réponse(s) sur <strong id="progress-answered">0</strong></p>
+            <ul id="progress-list" class="progress-list"></ul>
+            <p class="muted small">Le bilan reste dans cette page : il s'efface si vous la rechargez. Les réponses données à l'assistant y comptent aussi.</p>
+          </aside>
+        </div>
+
+        <div id="quiz" class="quiz" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="concours" class="section section-alt" aria-labelledby="exam-heading">
+      <div class="wrap">
+        <h2 id="exam-heading">Trouver un concours</h2>
+        <p class="section-lead">Tapez quelques mots de l'intitulé, par exemple « infirmier », « douanes » ou « adjoints administratifs ». Le diplôme demandé et l'organisateur sont donnés tels qu'ils figurent dans nos données.</p>
+        <form id="exam-form" class="search-row" role="search" novalidate>
+          <label class="sr-only" for="exam-query">Intitulé du concours</label>
+          <input id="exam-query" name="query" type="search" placeholder="Ex. : infirmier" maxlength="80" autocomplete="off">
+          <button id="exam-button" class="btn btn-accent" type="submit">Chercher</button>
+        </form>
+        <p id="exam-error" class="alert" role="alert" hidden></p>
+        <ul id="exam-results" class="exam-results" aria-live="polite"></ul>
+      </div>
+    </section>
+
+    <section id="plan" class="section" aria-labelledby="plan-heading">
+      <div class="wrap">
+        <h2 id="plan-heading">Plan de révision</h2>
+        <p class="section-lead">Indiquez la date de votre concours et le temps dont vous disposez. Le plan met en avant les thèmes où vous vous êtes trompé pendant la séance.</p>
+        <form id="plan-form" class="card form-card plan-form" novalidate>
+          <div class="field-row">
+            <div>
+              <label for="exam-date">Date du concours</label>
+              <input id="exam-date" name="examDate" type="date" required>
+            </div>
+            <div>
+              <label for="hours">Heures par semaine</label>
+              <input id="hours" name="hoursPerWeek" type="number" min="1" max="40" value="6" inputmode="numeric">
+            </div>
+          </div>
+          <button id="plan-button" class="btn btn-primary" type="submit">Calculer mon plan</button>
+          <p id="plan-error" class="alert" role="alert" hidden></p>
+        </form>
+        <div id="plan-result" class="plan-result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="assistant" class="assistant section section-alt" aria-labelledby="assistant-heading">
+      <div class="wrap">
+        <h2 id="assistant-heading">Demander à Coach Concours BF</h2>
+        <p>L'assistant retrouve votre concours et le diplôme demandé, vous pose des questions de la banque, les corrige avec l'explication du site et vous prépare un plan de révision. Il ne répond qu'à partir des données de ce site.</p>
+        <p class="assistant-note">L'assistant fonctionne dans votre navigateur avec <strong>votre propre fournisseur d'IA</strong> : vos messages, et les données de cette page qu'il lit, sont envoyés au fournisseur que vous choisissez dans les réglages ci-dessous (« AI model settings »). Rien n'est envoyé à Coach Concours BF. Aucune action de l'assistant ne paie, n'inscrit ni n'envoie quoi que ce soit.</p>
+        <p id="assistant-status" role="status">Connexion de l'assistant… Si ce message reste affiché, l'assistant n'a pas pu se charger. Vous pouvez toujours utiliser la page directement.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="band" aria-hidden="true"></div>
+    <div class="wrap footer-grid">
+      <p><strong>Coach Concours BF</strong> — site de préparation, sans lien avec l'administration. Questions et catalogue des concours : extrait public de la plateforme Réussite Concours. Informations officielles : <a href="https://www.concours.gov.bf/" rel="noopener">concours.gov.bf</a>.</p>
+      <p class="small">Assistant : runtime navigateur du dépôt <a href="https://github.com/cognizant-ai-labs/agentic-web" rel="noopener">cognizant-ai-labs/agentic-web</a> (licence Apache 2.0). Réseau d'agents public : <a href="agent-manifest.json">agent-manifest.json</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

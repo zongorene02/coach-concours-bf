@@ -1,0 +1,697 @@
+{
+ "matieres": {
+  "action-sociale": {
+   "nom": "Action sociale",
+   "themes": {
+    "genre-famille": {
+     "nom": "Genre et famille",
+     "questions": 80,
+     "fichier": "qcm/action-sociale/genre-famille.json"
+    },
+    "handicap-inclusion": {
+     "nom": "Handicap et inclusion",
+     "questions": 80,
+     "fichier": "qcm/action-sociale/handicap-inclusion.json"
+    },
+    "jeunesse-emploi": {
+     "nom": "Jeunesse et emploi",
+     "questions": 80,
+     "fichier": "qcm/action-sociale/jeunesse-emploi.json"
+    },
+    "protection-enfance": {
+     "nom": "Protection de l'enfance",
+     "questions": 120,
+     "fichier": "qcm/action-sociale/protection-enfance.json"
+    },
+    "travail-social": {
+     "nom": "Travail social",
+     "questions": 80,
+     "fichier": "qcm/action-sociale/travail-social.json"
+    }
+   }
+  },
+  "agriculture-environnement": {
+   "nom": "Agriculture et environnement",
+   "themes": {
+    "agronomie": {
+     "nom": "Agronomie",
+     "questions": 80,
+     "fichier": "qcm/agriculture-environnement/agronomie.json"
+    },
+    "elevage": {
+     "nom": "Élevage",
+     "questions": 120,
+     "fichier": "qcm/agriculture-environnement/elevage.json"
+    },
+    "foresterie": {
+     "nom": "Foresterie et faune",
+     "questions": 110,
+     "fichier": "qcm/agriculture-environnement/foresterie.json"
+    },
+    "peche-aquaculture": {
+     "nom": "Pêche et aquaculture",
+     "questions": 110,
+     "fichier": "qcm/agriculture-environnement/peche-aquaculture.json"
+    },
+    "sols-climat": {
+     "nom": "Sols, eau et climat",
+     "questions": 83,
+     "fichier": "qcm/agriculture-environnement/sols-climat.json"
+    }
+   }
+  },
+  "allemand": {
+   "nom": "Allemand",
+   "themes": {
+    "kommunikation": {
+     "nom": "Kommunikation",
+     "questions": 40,
+     "fichier": "qcm/allemand/kommunikation.json"
+    },
+    "lesen-verstehen": {
+     "nom": "Lesen und Verstehen",
+     "questions": 40,
+     "fichier": "qcm/allemand/lesen-verstehen.json"
+    },
+    "wortschatz": {
+     "nom": "Wortschatz",
+     "questions": 120,
+     "fichier": "qcm/allemand/wortschatz.json"
+    }
+   }
+  },
+  "anglais": {
+   "nom": "Anglais",
+   "themes": {
+    "grammar": {
+     "nom": "Grammar",
+     "questions": 120,
+     "fichier": "qcm/anglais/grammar.json"
+    },
+    "tenses": {
+     "nom": "Tenses",
+     "questions": 80,
+     "fichier": "qcm/anglais/tenses.json"
+    },
+    "usage": {
+     "nom": "Usage and comprehension",
+     "questions": 80,
+     "fichier": "qcm/anglais/usage.json"
+    },
+    "vocabulary": {
+     "nom": "Vocabulary",
+     "questions": 120,
+     "fichier": "qcm/anglais/vocabulary.json"
+    }
+   }
+  },
+  "arabe-et-education-islamique": {
+   "nom": "Arabe et éducation islamique",
+   "themes": {
+    "lecture-coranique": {
+     "nom": "Lecture et textes",
+     "questions": 4,
+     "fichier": "qcm/arabe-et-education-islamique/lecture-coranique.json"
+    }
+   }
+  },
+  "arts-et-culture": {
+   "nom": "Arts et culture",
+   "themes": {
+    "danse-expression": {
+     "nom": "Danse et expression corporelle",
+     "questions": 80,
+     "fichier": "qcm/arts-et-culture/danse-expression.json"
+    },
+    "dessin-arts-plastiques": {
+     "nom": "Dessin et arts plastiques",
+     "questions": 120,
+     "fichier": "qcm/arts-et-culture/dessin-arts-plastiques.json"
+    },
+    "patrimoine-culturel": {
+     "nom": "Patrimoine culturel",
+     "questions": 20,
+     "fichier": "qcm/arts-et-culture/patrimoine-culturel.json"
+    }
+   }
+  },
+  "communication-culture": {
+   "nom": "Communication, culture et tourisme",
+   "themes": {
+    "archives-documentation": {
+     "nom": "Archives, bibliothèques et documentation",
+     "questions": 120,
+     "fichier": "qcm/communication-culture/archives-documentation.json"
+    },
+    "journalisme-medias": {
+     "nom": "Journalisme et médias",
+     "questions": 80,
+     "fichier": "qcm/communication-culture/journalisme-medias.json"
+    },
+    "patrimoine-arts": {
+     "nom": "Patrimoine, musées et arts",
+     "questions": 81,
+     "fichier": "qcm/communication-culture/patrimoine-arts.json"
+    },
+    "tourisme-hotellerie": {
+     "nom": "Tourisme et hôtellerie",
+     "questions": 91,
+     "fichier": "qcm/communication-culture/tourisme-hotellerie.json"
+    }
+   }
+  },
+  "culture-generale": {
+   "nom": "Culture générale",
+   "themes": {
+    "afrique": {
+     "nom": "Afrique : histoire et géographie",
+     "questions": 120,
+     "fichier": "qcm/culture-generale/afrique.json"
+    },
+    "arts-lettres-sport": {
+     "nom": "Arts, littérature et sport",
+     "questions": 120,
+     "fichier": "qcm/culture-generale/arts-lettres-sport.json"
+    },
+    "citoyennete-civisme": {
+     "nom": "Citoyenneté et civisme",
+     "questions": 120,
+     "fichier": "qcm/culture-generale/citoyennete-civisme.json"
+    },
+    "geographie-burkina": {
+     "nom": "Géographie du Burkina Faso",
+     "questions": 120,
+     "fichier": "qcm/culture-generale/geographie-burkina.json"
+    },
+    "histoire-burkina": {
+     "nom": "Histoire du Burkina Faso",
+     "questions": 120,
+     "fichier": "qcm/culture-generale/histoire-burkina.json"
+    },
+    "monde": {
+     "nom": "Monde : histoire et géographie",
+     "questions": 120,
+     "fichier": "qcm/culture-generale/monde.json"
+    },
+    "organisations-internationales": {
+     "nom": "Organisations internationales et africaines",
+     "questions": 120,
+     "fichier": "qcm/culture-generale/organisations-internationales.json"
+    },
+    "sciences-techniques": {
+     "nom": "Sciences, techniques et inventions",
+     "questions": 120,
+     "fichier": "qcm/culture-generale/sciences-techniques.json"
+    }
+   }
+  },
+  "droit-institutions": {
+   "nom": "Droit et institutions",
+   "themes": {
+    "droit-administratif": {
+     "nom": "Droit administratif",
+     "questions": 83,
+     "fichier": "qcm/droit-institutions/droit-administratif.json"
+    },
+    "droit-civil-famille": {
+     "nom": "Droit civil et de la famille",
+     "questions": 82,
+     "fichier": "qcm/droit-institutions/droit-civil-famille.json"
+    },
+    "droit-constitutionnel": {
+     "nom": "Droit constitutionnel",
+     "questions": 80,
+     "fichier": "qcm/droit-institutions/droit-constitutionnel.json"
+    },
+    "droit-penal-procedure": {
+     "nom": "Droit pénal et procédure",
+     "questions": 120,
+     "fichier": "qcm/droit-institutions/droit-penal-procedure.json"
+    },
+    "droit-travail-protection-sociale": {
+     "nom": "Droit du travail et protection sociale",
+     "questions": 80,
+     "fichier": "qcm/droit-institutions/droit-travail-protection-sociale.json"
+    },
+    "droits-humains": {
+     "nom": "Droits humains",
+     "questions": 80,
+     "fichier": "qcm/droit-institutions/droits-humains.json"
+    },
+    "fonction-publique": {
+     "nom": "Fonction publique et déontologie",
+     "questions": 80,
+     "fichier": "qcm/droit-institutions/fonction-publique.json"
+    },
+    "notions-juridiques": {
+     "nom": "Notions juridiques de base",
+     "questions": 79,
+     "fichier": "qcm/droit-institutions/notions-juridiques.json"
+    },
+    "relations-internationales": {
+     "nom": "Relations internationales et diplomatie",
+     "questions": 80,
+     "fichier": "qcm/droit-institutions/relations-internationales.json"
+    }
+   }
+  },
+  "economie-gestion": {
+   "nom": "Économie et gestion",
+   "themes": {
+    "comptabilite": {
+     "nom": "Comptabilité",
+     "questions": 120,
+     "fichier": "qcm/economie-gestion/comptabilite.json"
+    },
+    "economie-generale": {
+     "nom": "Économie générale",
+     "questions": 80,
+     "fichier": "qcm/economie-gestion/economie-generale.json"
+    },
+    "finances-publiques": {
+     "nom": "Finances publiques",
+     "questions": 111,
+     "fichier": "qcm/economie-gestion/finances-publiques.json"
+    },
+    "fiscalite-douane": {
+     "nom": "Fiscalité et douane",
+     "questions": 80,
+     "fichier": "qcm/economie-gestion/fiscalite-douane.json"
+    },
+    "gestion-entreprise": {
+     "nom": "Gestion de l'entreprise",
+     "questions": 80,
+     "fichier": "qcm/economie-gestion/gestion-entreprise.json"
+    },
+    "gestion-ressources-humaines": {
+     "nom": "Gestion des ressources humaines",
+     "questions": 80,
+     "fichier": "qcm/economie-gestion/gestion-ressources-humaines.json"
+    },
+    "monnaie-integration": {
+     "nom": "Monnaie et intégration régionale",
+     "questions": 82,
+     "fichier": "qcm/economie-gestion/monnaie-integration.json"
+    },
+    "secretariat-bureautique-administrative": {
+     "nom": "Secrétariat et techniques administratives",
+     "questions": 80,
+     "fichier": "qcm/economie-gestion/secretariat-bureautique-administrative.json"
+    },
+    "statistique-demographie": {
+     "nom": "Statistique et démographie",
+     "questions": 80,
+     "fichier": "qcm/economie-gestion/statistique-demographie.json"
+    }
+   }
+  },
+  "francais": {
+   "nom": "Français",
+   "themes": {
+    "comprehension": {
+     "nom": "Compréhension et logique du texte",
+     "questions": 120,
+     "fichier": "qcm/francais/comprehension.json"
+    },
+    "conjugaison": {
+     "nom": "Conjugaison",
+     "questions": 120,
+     "fichier": "qcm/francais/conjugaison.json"
+    },
+    "expression-figures": {
+     "nom": "Expression et figures de style",
+     "questions": 120,
+     "fichier": "qcm/francais/expression-figures.json"
+    },
+    "grammaire": {
+     "nom": "Grammaire",
+     "questions": 120,
+     "fichier": "qcm/francais/grammaire.json"
+    },
+    "orthographe": {
+     "nom": "Orthographe",
+     "questions": 120,
+     "fichier": "qcm/francais/orthographe.json"
+    },
+    "vocabulaire": {
+     "nom": "Vocabulaire",
+     "questions": 120,
+     "fichier": "qcm/francais/vocabulaire.json"
+    }
+   }
+  },
+  "genie-technique": {
+   "nom": "Génie et techniques",
+   "themes": {
+    "electricite-mecanique": {
+     "nom": "Électricité et mécanique",
+     "questions": 101,
+     "fichier": "qcm/genie-technique/electricite-mecanique.json"
+    },
+    "genie-civil-btp": {
+     "nom": "Génie civil et BTP",
+     "questions": 80,
+     "fichier": "qcm/genie-technique/genie-civil-btp.json"
+    },
+    "hydraulique-assainissement": {
+     "nom": "Hydraulique et assainissement",
+     "questions": 120,
+     "fichier": "qcm/genie-technique/hydraulique-assainissement.json"
+    },
+    "topographie-dessin": {
+     "nom": "Topographie et dessin technique",
+     "questions": 120,
+     "fichier": "qcm/genie-technique/topographie-dessin.json"
+    },
+    "transport-logistique": {
+     "nom": "Transport et logistique",
+     "questions": 80,
+     "fichier": "qcm/genie-technique/transport-logistique.json"
+    }
+   }
+  },
+  "histoire-geographie": {
+   "nom": "Histoire-géographie",
+   "themes": {
+    "afrique": {
+     "nom": "Afrique",
+     "questions": 10,
+     "fichier": "qcm/histoire-geographie/afrique.json"
+    },
+    "geographie-burkina": {
+     "nom": "Géographie du Burkina Faso",
+     "questions": 46,
+     "fichier": "qcm/histoire-geographie/geographie-burkina.json"
+    },
+    "monde": {
+     "nom": "Monde",
+     "questions": 3,
+     "fichier": "qcm/histoire-geographie/monde.json"
+    }
+   }
+  },
+  "informatique": {
+   "nom": "Informatique",
+   "themes": {
+    "bureautique": {
+     "nom": "Bureautique",
+     "questions": 120,
+     "fichier": "qcm/informatique/bureautique.json"
+    },
+    "internet-reseaux": {
+     "nom": "Internet et réseaux",
+     "questions": 120,
+     "fichier": "qcm/informatique/internet-reseaux.json"
+    },
+    "materiel-systemes": {
+     "nom": "Matériel et systèmes",
+     "questions": 120,
+     "fichier": "qcm/informatique/materiel-systemes.json"
+    },
+    "securite-numerique": {
+     "nom": "Sécurité numérique",
+     "questions": 100,
+     "fichier": "qcm/informatique/securite-numerique.json"
+    }
+   }
+  },
+  "langues-nationales": {
+   "nom": "Langues nationales",
+   "themes": {
+    "culture-locale": {
+     "nom": "Culture locale",
+     "questions": 20,
+     "fichier": "qcm/langues-nationales/culture-locale.json"
+    },
+    "lecture-ecriture": {
+     "nom": "Lecture et écriture",
+     "questions": 40,
+     "fichier": "qcm/langues-nationales/lecture-ecriture.json"
+    },
+    "vocabulaire": {
+     "nom": "Vocabulaire",
+     "questions": 40,
+     "fichier": "qcm/langues-nationales/vocabulaire.json"
+    }
+   }
+  },
+  "mathematiques": {
+   "nom": "Mathématiques",
+   "themes": {
+    "algebre-equations": {
+     "nom": "Algèbre et équations",
+     "questions": 120,
+     "fichier": "qcm/mathematiques/algebre-equations.json"
+    },
+    "arithmetique": {
+     "nom": "Arithmétique",
+     "questions": 120,
+     "fichier": "qcm/mathematiques/arithmetique.json"
+    },
+    "geometrie": {
+     "nom": "Géométrie",
+     "questions": 120,
+     "fichier": "qcm/mathematiques/geometrie.json"
+    },
+    "mesures-conversions": {
+     "nom": "Mesures et conversions",
+     "questions": 120,
+     "fichier": "qcm/mathematiques/mesures-conversions.json"
+    },
+    "pourcentages-proportionnalite": {
+     "nom": "Pourcentages et proportionnalité",
+     "questions": 80,
+     "fichier": "qcm/mathematiques/pourcentages-proportionnalite.json"
+    },
+    "problemes": {
+     "nom": "Problèmes",
+     "questions": 120,
+     "fichier": "qcm/mathematiques/problemes.json"
+    },
+    "statistiques-probabilites": {
+     "nom": "Statistiques et probabilités",
+     "questions": 120,
+     "fichier": "qcm/mathematiques/statistiques-probabilites.json"
+    }
+   }
+  },
+  "methodologie": {
+   "nom": "Méthodologie",
+   "themes": {
+    "sources": {
+     "nom": "Sources et lecture critique",
+     "questions": 7,
+     "fichier": "qcm/methodologie/sources.json"
+    }
+   }
+  },
+  "pedagogie": {
+   "nom": "Pédagogie et éducation",
+   "themes": {
+    "deontologie-enseignant": {
+     "nom": "Déontologie de l'enseignant",
+     "questions": 80,
+     "fichier": "qcm/pedagogie/deontologie-enseignant.json"
+    },
+    "didactique": {
+     "nom": "Didactique et méthodes",
+     "questions": 120,
+     "fichier": "qcm/pedagogie/didactique.json"
+    },
+    "petite-enfance-prescolaire": {
+     "nom": "Petite enfance et préscolaire",
+     "questions": 80,
+     "fichier": "qcm/pedagogie/petite-enfance-prescolaire.json"
+    },
+    "psychopedagogie": {
+     "nom": "Psychopédagogie",
+     "questions": 80,
+     "fichier": "qcm/pedagogie/psychopedagogie.json"
+    },
+    "sport-education-physique": {
+     "nom": "Sport et éducation physique",
+     "questions": 80,
+     "fichier": "qcm/pedagogie/sport-education-physique.json"
+    },
+    "vie-scolaire-orientation": {
+     "nom": "Vie scolaire et orientation",
+     "questions": 80,
+     "fichier": "qcm/pedagogie/vie-scolaire-orientation.json"
+    }
+   }
+  },
+  "philosophie": {
+   "nom": "Philosophie",
+   "themes": {
+    "argumentation": {
+     "nom": "Argumentation",
+     "questions": 80,
+     "fichier": "qcm/philosophie/argumentation.json"
+    }
+   }
+  },
+  "physique-chimie": {
+   "nom": "Physique-chimie",
+   "themes": {
+    "chimie-generale": {
+     "nom": "Chimie générale",
+     "questions": 80,
+     "fichier": "qcm/physique-chimie/chimie-generale.json"
+    },
+    "chimie-organique": {
+     "nom": "Chimie organique",
+     "questions": 80,
+     "fichier": "qcm/physique-chimie/chimie-organique.json"
+    },
+    "electricite": {
+     "nom": "Électricité",
+     "questions": 120,
+     "fichier": "qcm/physique-chimie/electricite.json"
+    },
+    "mecanique": {
+     "nom": "Mécanique",
+     "questions": 120,
+     "fichier": "qcm/physique-chimie/mecanique.json"
+    },
+    "optique": {
+     "nom": "Optique",
+     "questions": 80,
+     "fichier": "qcm/physique-chimie/optique.json"
+    }
+   }
+  },
+  "psychotechnique": {
+   "nom": "Tests psychotechniques",
+   "themes": {
+    "analogies-verbales": {
+     "nom": "Analogies verbales",
+     "questions": 120,
+     "fichier": "qcm/psychotechnique/analogies-verbales.json"
+    },
+    "codages": {
+     "nom": "Codages et séries",
+     "questions": 120,
+     "fichier": "qcm/psychotechnique/codages.json"
+    },
+    "intrus": {
+     "nom": "Chasser l'intrus",
+     "questions": 120,
+     "fichier": "qcm/psychotechnique/intrus.json"
+    },
+    "logique-deductive": {
+     "nom": "Logique déductive",
+     "questions": 120,
+     "fichier": "qcm/psychotechnique/logique-deductive.json"
+    },
+    "suites-lettres": {
+     "nom": "Suites de lettres",
+     "questions": 120,
+     "fichier": "qcm/psychotechnique/suites-lettres.json"
+    }
+   }
+  },
+  "sante": {
+   "nom": "Santé et soins",
+   "themes": {
+    "anatomie-physiologie": {
+     "nom": "Anatomie et physiologie",
+     "questions": 80,
+     "fichier": "qcm/sante/anatomie-physiologie.json"
+    },
+    "maladies": {
+     "nom": "Maladies et prévention",
+     "questions": 80,
+     "fichier": "qcm/sante/maladies.json"
+    },
+    "nutrition": {
+     "nom": "Nutrition",
+     "questions": 80,
+     "fichier": "qcm/sante/nutrition.json"
+    },
+    "pharmacie-laboratoire": {
+     "nom": "Pharmacie et laboratoire",
+     "questions": 80,
+     "fichier": "qcm/sante/pharmacie-laboratoire.json"
+    },
+    "premiers-secours": {
+     "nom": "Premiers secours",
+     "questions": 80,
+     "fichier": "qcm/sante/premiers-secours.json"
+    },
+    "sante-maternelle-infantile": {
+     "nom": "Santé maternelle et infantile",
+     "questions": 80,
+     "fichier": "qcm/sante/sante-maternelle-infantile.json"
+    },
+    "sante-publique": {
+     "nom": "Santé publique",
+     "questions": 120,
+     "fichier": "qcm/sante/sante-publique.json"
+    },
+    "soins-infirmiers": {
+     "nom": "Soins infirmiers",
+     "questions": 80,
+     "fichier": "qcm/sante/soins-infirmiers.json"
+    }
+   }
+  },
+  "securite-defense": {
+   "nom": "Sécurité et défense",
+   "themes": {
+    "administration-penitentiaire": {
+     "nom": "Administration pénitentiaire",
+     "questions": 80,
+     "fichier": "qcm/securite-defense/administration-penitentiaire.json"
+    },
+    "defense-armees": {
+     "nom": "Défense et vie militaire",
+     "questions": 120,
+     "fichier": "qcm/securite-defense/defense-armees.json"
+    },
+    "protection-civile-secours": {
+     "nom": "Protection civile et secours",
+     "questions": 81,
+     "fichier": "qcm/securite-defense/protection-civile-secours.json"
+    },
+    "securite-publique": {
+     "nom": "Sécurité publique et police",
+     "questions": 80,
+     "fichier": "qcm/securite-defense/securite-publique.json"
+    }
+   }
+  },
+  "svt": {
+   "nom": "Sciences de la vie et de la Terre",
+   "themes": {
+    "cellule-genetique": {
+     "nom": "Cellule et génétique",
+     "questions": 88,
+     "fichier": "qcm/svt/cellule-genetique.json"
+    },
+    "corps-humain": {
+     "nom": "Corps humain",
+     "questions": 120,
+     "fichier": "qcm/svt/corps-humain.json"
+    },
+    "ecologie-environnement": {
+     "nom": "Écologie et environnement",
+     "questions": 120,
+     "fichier": "qcm/svt/ecologie-environnement.json"
+    },
+    "geologie": {
+     "nom": "Géologie",
+     "questions": 80,
+     "fichier": "qcm/svt/geologie.json"
+    },
+    "sante-hygiene": {
+     "nom": "Santé et hygiène",
+     "questions": 120,
+     "fichier": "qcm/svt/sante-hygiene.json"
+    }
+   }
+  }
+ },
+ "total_publie": 10552,
+ "total_banque": 16381,
+ "avertissement": "Contenus de préparation rédigés pour la plateforme Réussite Concours. Ce ne sont pas des annales officielles."
+}
